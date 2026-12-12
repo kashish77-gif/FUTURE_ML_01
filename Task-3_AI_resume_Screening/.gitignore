@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+
+# Original/private resume data
+data/data/Resume.csv
+data/data/processed_resumes.csv
+data/data/extracted_skills.csv
+data/data/ranked_candidates.csv
+
+# Original resume PDFs
+data/**/*.pdf
+
+# Keep only the sanitized demo dataset
+!data/data/extracted_skills_public.csv
+

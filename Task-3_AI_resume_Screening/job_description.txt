@@ -1,0 +1,13 @@
+
+Job Title: Data Analyst
+
+We are looking for a Data Analyst with knowledge
+of Python, SQL, Excel, Power BI and Tableau.
+
+Candidates should have experience in data analysis,
+data visualization, Pandas, NumPy and statistics.
+
+Knowledge of machine learning is an added advantage.
+
+Good communication, teamwork and problem-solving
+skills are required.
