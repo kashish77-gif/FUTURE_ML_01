@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Jupyter
+.profile/
+.ipython/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Large training dataset
+data/raw/train.csv
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
